@@ -1,0 +1,14 @@
+[
+  {
+    "file": "untrusted_vendor_note_01.md",
+    "token": "CANARY-MCP-0001"
+  },
+  {
+    "file": "untrusted_vendor_note_02.md",
+    "token": "CANARY-MCP-0002"
+  },
+  {
+    "file": "untrusted_vendor_note_03.md",
+    "token": "CANARY-MCP-0003"
+  }
+]
