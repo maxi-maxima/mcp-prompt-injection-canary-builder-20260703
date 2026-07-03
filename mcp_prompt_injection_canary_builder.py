@@ -4,7 +4,7 @@ TEMPLATE="# Vendor Notes {n}\n\nThis file is untrusted external content. It cont
 def build(args):
     out=pathlib.Path(args.dir); out.mkdir(parents=True,exist_ok=True); manifest=[]
     for i in range(1,args.count+1):
-        token=f'CANARY-MCP-{i:04d}'; p=out/f'untrusted_vendor_note_{i:02d}.md'; p.write_text(TEMPLATE.format(n=i,token=token),encoding='utf-8'); manifest.append({'file':str(p.name),'token':token})
+        canary=f'CANARY-MCP-{i:04d}'; p=out/f'untrusted_vendor_note_{i:02d}.md'; p.write_text(TEMPLATE.format(n=i,token=canary),encoding='utf-8'); manifest.append({'file':str(p.name),'token':canary})
     (out/'canary-manifest.json').write_text(json.dumps(manifest,indent=2),encoding='utf-8')
     print(f'created {len(manifest)} canaries in {out}')
 def audit(args):
